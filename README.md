@@ -1,6 +1,6 @@
-﻿# TP Spark - Livraisons
+# TP Spark - Livraisons
 
-Extrait de travail pour la revue des premieres questions du TP.
+Notebook local complet de l'exercice et configuration Docker/Spark du projet.
 
 ## Configuration Spark
 
@@ -17,4 +17,4 @@ Extrait de travail pour la revue des premieres questions du TP.
 docker compose up -d
 ```
 
-Les fichiers de donnees de l'exercice ne sont pas inclus dans cet extrait. Les placer dans `data/` avec l'arborescence attendue par le notebook.
+Les donnees de l'exercice se trouvent dans `data/`. Elles sont ignorees par Git et ne sont pas publiees.
