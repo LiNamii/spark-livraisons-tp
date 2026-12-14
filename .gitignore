@@ -1,0 +1,11 @@
+events/*
+!events/.gitkeep
+resultats/*
+!resultats/.gitkeep
+notebooks/.ipynb_checkpoints/
+
+# Donnees et notebooks de travail complets, gardes localement
+data/
+notebooks/exercice_livraisons_complet.ipynb
+notebooks/exercice_livraisons_execute.ipynb
+
